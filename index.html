@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -7,26 +8,24 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Header -->
+
     <header>
         <h1>🍤 Saboretto Salgados</h1>
         <p>Salgados Premium Feitos com Amor</p>
     </header>
 
-    <!-- Main Content -->
     <main>
-        <!-- Section Header -->
         <div class="section-header">
             <h2>CARDÁPIO</h2>
             <div class="divider"></div>
             <p>Toque em qualquer produto para ver detalhes completos</p>
         </div>
 
-        <!-- Products Grid -->
         <div class="products-grid" id="productsGrid">
+
             <div class="product-card" data-index="0">
                 <div class="product-image">
-                    <img src=img/coxinha.jpg" alt="Coxinhas">
+                    <img src="coxinha.jpg" alt="Coxinhas">
                     <div class="price-badge">R$ 65,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -37,7 +36,7 @@
 
             <div class="product-card" data-index="1">
                 <div class="product-image">
-                    <img src="img/bolinho-queijo.jpg" alt="Bolinho de Queijo">
+                    <img src="bolinho-queijo.jpg" alt="Bolinho de Queijo">
                     <div class="price-badge">R$ 65,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -48,7 +47,7 @@
 
             <div class="product-card" data-index="2">
                 <div class="product-image">
-                    <img src="img/bolinho-carne.jpg" alt="Bolinho de Carne">
+                    <img src="bolinho-carne.jpg" alt="Bolinho de Carne">
                     <div class="price-badge">R$ 65,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -59,7 +58,7 @@
 
             <div class="product-card" data-index="3">
                 <div class="product-image">
-                    <img src= "img/risoles.jpg" alt="Risoles">
+                    <img src="risoles.jpg" alt="Risoles">
                     <div class="price-badge">R$ 65,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -70,7 +69,7 @@
 
             <div class="product-card" data-index="4">
                 <div class="product-image">
-                    <img src="img/bolinho-calabresa.jpg" alt="Bolinho de Calabresa">
+                    <img src="bolinho-calabresa.jpg" alt="Bolinho de Calabresa">
                     <div class="price-badge">R$ 65,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -81,7 +80,7 @@
 
             <div class="product-card" data-index="5">
                 <div class="product-image">
-                    <img src="img/enroladinho-salsicha.jpg" alt="Enroladinho de Salsicha">
+                    <img src="enroladinho-salsicha.jpg" alt="Enroladinho de Salsicha">
                     <div class="price-badge">R$ 65,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -92,7 +91,7 @@
 
             <div class="product-card" data-index="6">
                 <div class="product-image">
-                    <img src="img/kibe.jpg" alt="Kibes">
+                    <img src="kibe.jpg" alt="Kibes">
                     <div class="price-badge">R$ 65,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -103,7 +102,7 @@
 
             <div class="product-card" data-index="7">
                 <div class="product-image">
-                    <img src="img/mini-pastel-queijo.jpg" alt="Mini Pastel de Queijo">
+                    <img src="mini-pastel-queijo.jpg" alt="Mini Pastel de Queijo">
                     <div class="price-badge">R$ 70,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -114,7 +113,7 @@
 
             <div class="product-card" data-index="8">
                 <div class="product-image">
-                    <img src="img/mini-pastel-carne.jpg" alt="Mini Pastel de Carne">
+                    <img src="mini-pastel-carne.jpg" alt="Mini Pastel de Carne">
                     <div class="price-badge">R$ 70,00 o cento</div>
                 </div>
                 <div class="product-info">
@@ -122,19 +121,22 @@
                     <p class="product-description">A novidade do cardápio! Mini pastéis de carne moída, temperada com especiarias e fritos na hora. A massa fina e crocante envolve um recheio suculento, garantindo um sabor caseiro e inesquecível. Ideal para quem busca um salgado tradicional e saboroso.</p>
                 </div>
             </div>
+
         </div>
     </main>
 
-    <!-- Modal -->
     <div class="modal" id="productModal">
         <div class="modal-content">
             <div class="modal-header">
                 <h2 class="modal-title" id="modalProductName"></h2>
                 <button class="close-btn" id="closeBtn">&times;</button>
             </div>
+
             <img id="modalProductImage" class="modal-image" src="" alt="">
+
             <div class="modal-price" id="modalProductPrice"></div>
             <div class="modal-description" id="modalProductDescription"></div>
+
             <div class="modal-navigation">
                 <button class="nav-btn" id="prevBtn">← Anterior</button>
                 <button class="nav-btn" id="nextBtn">Próximo →</button>
@@ -142,23 +144,26 @@
         </div>
     </div>
 
-    <!-- Footer -->
     <footer>
         <div class="footer-content">
             <h2 class="footer-title">Saboretto Salgados</h2>
+
             <div class="footer-info">
                 <div class="footer-section">
                     <h3>📍 Localização</h3>
                     <p>Rua Carlos Lamarca, 29<br>Jardim Santa Maria, Osasco</p>
                 </div>
+
                 <div class="footer-section">
                     <h3>📞 Contato</h3>
                     <p>WhatsApp: (55+) 11 947850053</p>
                 </div>
+
                 <div class="footer-section">
                     <h3>⏰ Horário de Funcionamento</h3>
                     <p>Segunda a Sábado: 8h às 19h<br>Domingos e Feriados: 8h às 15h</p>
                 </div>
+
                 <div class="footer-section">
                     <h3>📱 Contato Rápido</h3>
                     <div class="footer-links">
@@ -167,79 +172,84 @@
                     </div>
                 </div>
             </div>
+
             <div class="footer-bottom">
                 <p>&copy; 2025 Saboretto Salgados. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
 
-    <!-- Floating Buttons -->
     <div class="floating-buttons">
         <button class="floating-btn share-btn" id="shareBtn" title="Compartilhar cardápio">
             📤
         </button>
-        <a href="https://wa.me/5511947850053" target="_blank" class="floating-btn instagram-btn" title="Fale conosco pelo WhatsApp">
+
+        <a href="https://wa.me/5511947850053" target="_blank"
+           class="floating-btn instagram-btn"
+           title="Fale conosco pelo WhatsApp">
             💬
         </a>
     </div>
 
-    <div class="copy-notification" id="copyNotification">Link copiado! Compartilhe com seus clientes.</div>
+    <div class="copy-notification" id="copyNotification">
+        Link copiado! Compartilhe com seus clientes.
+    </div>
 
     <script>
         // Dados dos produtos
         const products = [
             {
                 name: 'Coxinhas',
-                image: 'images/coxinha.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'coxinha.jpg',
+                price: 'R$ 65,00 o cento',
                 description: 'Nossa coxinha é um clássico irresistível! Feita com frango desfiado fresco, temperado na medida certa, envolvido em uma massa cremosa que fica crocante do lado de fora. A textura perfeita que você procura: exterior crocante que quebra sob os dentes e interior macio e suculento. Ideal para qualquer ocasião!'
             },
             {
                 name: 'Bolinho de Queijo',
-                image: 'images/bolinho-queijo.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'bolinho-queijo.jpg',
+                price: 'R$ 65,00 o cento',
                 description: 'Explosão de sabor! Nosso bolinho de queijo combina queijo derretido com uma massa levinha e frita até ficar dourada. O queijo flui morno quando você morde, criando uma experiência única. Preparado com queijo de primeira qualidade, é pura indulgência em cada unidade.'
             },
             {
                 name: 'Bolinho de Carne',
-                image: 'images/bolinho-carne.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'bolinho-carne.jpg',
+                price: 'R$ 65,00 o cento',
                 description: 'A sofisticação em pequenas bolas! Carne de primeira escolha, temperada com alho, cebola e temperos selecionados, recheada em uma massa crocante. A carne fica macia e suculenta, com sabor intenso e inesquecível. Perfeito para petiscar ou compartilhar.'
             },
             {
                 name: 'Risoles',
-                image: 'images/risoles.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'risoles.jpg',
+                price: 'R$ 65,00 o cento',
                 description: 'O requinte do salgado gourmet! Nossos risoles trazem a combinação premium de carne temperada e camarão, envolvidos em uma massa especial que fica irresistivelmente crocante. O recheio é generoso e feito com ingredientes de alta qualidade. Um salgado que impressiona pelo sabor refinado.'
             },
             {
                 name: 'Bolinho de Calabresa',
-                image: 'images/bolinho-calabresa.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'bolinho-calabresa.jpg',
+                price: 'R$ 65,00 o cento',
                 description: 'Picante, saboroso e viciante! A calabresa defumada traz aquele gosto autêntico que faz toda a diferença. Temperada perfeitamente, envolvida em massa crocante, cada bolinho é uma festa de sabor. Para quem ama um toque de tempero e não abre mão da qualidade.'
             },
             {
                 name: 'Enroladinho de Salsicha',
-                image: 'images/enroladinho-salsicha.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'enroladinho-salsicha.jpg',
+                price: 'R$ 65,00 o cento',
                 description: 'Simplicidade que encanta! A salsicha premium é cuidadosamente envolvida em nossa massa especial e frita até atingir o ponto perfeito de crocância. Quente, saboroso e satisfatório. Uma opção clássica que nunca sai de moda nos melhores eventos.'
             },
             {
                 name: 'Kibes',
-                image: 'images/kibe.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'kibe.jpg',
+                price: 'R$ 65,00 o cento',
                 description: 'Tradição que perdura! Nosso kibe é feito com receita clássica: massa de trigo com carne temperada, trazendo aquela textura característica e sabor autêntico. Crocante por fora, macio por dentro. Um verdadeiro clássico que prova que nem tudo precisa de inovação.'
             },
             {
                 name: 'Mini Pastel de Queijo',
-                image: 'images/mini-pastel-queijo.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'mini-pastel-queijo.jpg',
+                price: 'R$ 70,00 o cento',
                 description: 'Mini pastéis fritos em óleo quente para máxima crocância, com recheio generoso de queijo fresco e derretido. Perfeitos para festas e eventos, são a garantia de um petisco delicioso e que agrada a todos. Crocância e sabor em um formato irresistível.'
             },
             {
                 name: 'Mini Pastel de Carne',
-                image: 'images/mini-pastel-carne.jpg',
-                price: 'R$ 60,00 o cento',
+                image: 'mini-pastel-carne.jpg',
+                price: 'R$ 70,00 o cento',
                 description: 'A novidade do cardápio! Mini pastéis de carne moída, temperada com especiarias e fritos na hora. A massa fina e crocante envolve um recheio suculento, garantindo um sabor caseiro e inesquecível. Ideal para quem busca um salgado tradicional e saboroso.'
             }
         ];
@@ -249,18 +259,21 @@
         // Abrir modal
         function openModal(index) {
             currentProductIndex = index;
+
             const product = products[index];
+
             document.getElementById('modalProductName').textContent = product.name;
             document.getElementById('modalProductImage').src = product.image;
+            document.getElementById('modalProductImage').alt = product.name;
             document.getElementById('modalProductPrice').textContent = product.price;
             document.getElementById('modalProductDescription').textContent = product.description;
-            
-            // Atualizar botões de navegação
+
             const prevBtn = document.getElementById('prevBtn');
             const nextBtn = document.getElementById('nextBtn');
+
             prevBtn.disabled = index === 0;
             nextBtn.disabled = index === products.length - 1;
-            
+
             document.getElementById('productModal').classList.add('active');
         }
 
@@ -269,22 +282,24 @@
             document.getElementById('productModal').classList.remove('active');
         }
 
-        // Navegar produtos
+        // Produto anterior
         function previousProduct() {
             if (currentProductIndex > 0) {
                 openModal(currentProductIndex - 1);
             }
         }
 
+        // Próximo produto
         function nextProduct() {
             if (currentProductIndex < products.length - 1) {
                 openModal(currentProductIndex + 1);
             }
         }
 
-        // Compartilhar menu
+        // Compartilhar cardápio
         function shareMenu() {
             const url = window.location.href;
+
             if (navigator.share) {
                 navigator.share({
                     title: 'Saboretto Salgados',
@@ -293,8 +308,19 @@
                 }).catch(function(err) {
                     console.error('Erro ao compartilhar:', err);
                 });
+            } else if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(url)
+                    .then(showNotification)
+                    .catch(function(err) {
+                        console.error('Erro ao copiar link:', err);
+                    });
             } else {
-                navigator.clipboard.writeText(url);
+                const temporaryInput = document.createElement('textarea');
+                temporaryInput.value = url;
+                document.body.appendChild(temporaryInput);
+                temporaryInput.select();
+                document.execCommand('copy');
+                temporaryInput.remove();
                 showNotification();
             }
         }
@@ -302,16 +328,19 @@
         // Mostrar notificação
         function showNotification() {
             const notification = document.getElementById('copyNotification');
+
             notification.classList.add('show');
+
             setTimeout(function() {
                 notification.classList.remove('show');
             }, 2000);
         }
 
-        // Event listeners
+        // Eventos
         document.addEventListener('DOMContentLoaded', function() {
-            // Adicionar evento de clique nos cards
+
             const productCards = document.querySelectorAll('.product-card');
+
             productCards.forEach(function(card) {
                 card.addEventListener('click', function() {
                     const index = parseInt(this.getAttribute('data-index'));
@@ -319,23 +348,40 @@
                 });
             });
 
-            // Botão fechar modal
-            document.getElementById('closeBtn').addEventListener('click', closeModal);
+            document.getElementById('closeBtn')
+                .addEventListener('click', closeModal);
 
-            // Botões de navegação
-            document.getElementById('prevBtn').addEventListener('click', previousProduct);
-            document.getElementById('nextBtn').addEventListener('click', nextProduct);
+            document.getElementById('prevBtn')
+                .addEventListener('click', previousProduct);
 
-            // Botão compartilhar
-            document.getElementById('shareBtn').addEventListener('click', shareMenu);
+            document.getElementById('nextBtn')
+                .addEventListener('click', nextProduct);
 
-            // Fechar modal ao clicar fora
-            document.getElementById('productModal').addEventListener('click', function(event) {
-                if (event.target === this) {
+            document.getElementById('shareBtn')
+                .addEventListener('click', shareMenu);
+
+            document.getElementById('productModal')
+                .addEventListener('click', function(event) {
+                    if (event.target === this) {
+                        closeModal();
+                    }
+                });
+
+            // Fechar modal com a tecla ESC
+            document.addEventListener('keydown', function(event) {
+                if (event.key === 'Escape') {
                     closeModal();
                 }
             });
+
+            // Verificar se as imagens carregaram
+            document.querySelectorAll('.product-image img').forEach(function(img) {
+                img.addEventListener('error', function() {
+                    console.error('Não foi possível carregar a imagem:', img.src);
+                });
+            });
         });
     </script>
+
 </body>
 </html>
